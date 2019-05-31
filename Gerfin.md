@@ -12,3 +12,5 @@ com o arquivo encontrado nesta pasta.
 - No arquivo CONFIG, iguale as últimas linhas 'files' e 'BUFFERS', caso tais linhas não existam, crie-as.
 
 _Abra-os com o bloco de notas e altere no computador que deseja fazer o Gerfin funcionar._
+
+Sistema já obsoleto e utilizado apenas para consultas.
