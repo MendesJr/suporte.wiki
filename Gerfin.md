@@ -1,0 +1,14 @@
+### Gerfin
+
+Sistema Gerfin utilizado pelo Financeiro da Dias de Sousa. 
+Utilizado pela Incorporadora quando a Marta Jales saiu da Dias de Sousa e foi para a Incorporadora.
+
+Instalação: 
+Para que o sistema funcione corretamente, os arquivos AUTOEXEC E CONFIG, localizados no C:\WINDOWS\system32
+devem ser iguais aos dos arquivos encontrados nesta pasta.
+
+- No arquivo AUTOEXEC, iguale ou crie as três últimas linhas 'SET CLIPPER=F200', 'DOSKEY' e 'CLS' de acordo
+com o arquivo encontrado nesta pasta.
+- No arquivo CONFIG, iguale as últimas linhas 'files' e 'BUFFERS', caso tais linhas não existam, crie-as.
+
+_Abra-os com o bloco de notas e altere no computador que deseja fazer o Gerfin funcionar._
